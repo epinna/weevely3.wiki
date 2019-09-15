@@ -16,15 +16,10 @@ $ sudo pip install -r requirements.txt --upgrade
 
 ### OS X
 
-The following example runs on OS X with the [Macports](https://www.macports.org/) packaging system.
+OS X requires to install manually `gnureadline` Python package.
 
 ```bash
-$ sudo port install python27 py27-pip
-$ sudo port select --set pip pip27
-$ sudo port select --set python python27
-# Ideally, at this point you should install editline library (http://thrysoee.dk/editline/)
-# to have a working line completion in terminal. See issue #7 for more info.
-# Install requirements from within the weevely3/ folder
+$ sudo pip install gnureadline
 $ cd weevely3/
 $ sudo pip install -r requirements.txt --upgrade
 ```
