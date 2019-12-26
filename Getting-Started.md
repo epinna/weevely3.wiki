@@ -5,7 +5,7 @@ Weevely client communicates to the PHP agent installed into the target. Move to 
 ```
 $ ./weevely.py
  
-[+] weevely 3.6
+[+] weevely 4.0.0
 [!] Error: too few arguments
 
 [+] Run terminal to the target
