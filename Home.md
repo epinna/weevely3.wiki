@@ -26,7 +26,6 @@ Weevely is an essential tool for post exploitation tasks like privilege escalati
 * [Brute force SQL credentials](Bruteforce-SQL-credentials) - SQL passwords brute force on target
 * [Clean IP address from logs](Clean-IP-address-from-logs) - Remove the track from access logs
 * [Bypass disabled system shell functions via mod_cgi and .htaccess](Bypass-disabled-system-shell-functions-via-mod_cgi-and-.htaccess)
-* [Run Meterpreter Session](Run-Meterpreter-Session) - Spawn meterpreter sessions through weevely
 
 ## Contributing
 * [Running the testsuite](running-the-testsuite)
