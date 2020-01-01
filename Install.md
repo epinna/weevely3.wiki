@@ -20,6 +20,6 @@ OS X requires Python3 to be installed in the system. Follow the following comman
 ```bash
 $ sudo pip install gnureadline
 $ cd weevely3/
-$ sudo pip install -r requirements.txt --upgrade
+$ sudo pip3 install -r requirements.txt --upgrade
 ```
 
