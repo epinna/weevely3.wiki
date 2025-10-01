@@ -1,6 +1,10 @@
-## Installation
+## Installation (recommended)
 ```bash
 # Install uv   https://docs.astral.sh/uv/#installation
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Install weevely
+uv tool install https://github.com/epinna/weevely3.git
 ```
 
 ## Manual installation
