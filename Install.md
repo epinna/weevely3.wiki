@@ -1,9 +1,12 @@
 ## Installation
+```bash
+# Install uv   https://docs.astral.sh/uv/#installation
+```
 
+## Manual installation
 Clone the repository using a git client, or download the latest snapshot [here](https://github.com/epinna/weevely3/archive/master.zip).
 
 ### Linux
-
 The following example runs on a Debian/Ubuntu derived Linux environments with Python 3.
 
 ```bash
