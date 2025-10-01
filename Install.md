@@ -1,7 +1,7 @@
 ## Installation (recommended)
 ```bash
-# Install uv   https://docs.astral.sh/uv/#installation
-curl -LsSf https://astral.sh/uv/install.sh | sh
+# Install uv https://docs.astral.sh/uv/getting-started/installation/#pypi
+pipx install uv
 
 # Install weevely
 uv tool install https://github.com/epinna/weevely3.git
